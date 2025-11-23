@@ -1,0 +1,8 @@
+# Compiled Java class 
+*.class
+
+# Package directorie created by Java
+bin/
+
+
+

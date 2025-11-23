@@ -1,0 +1,6 @@
+2025-11-23,Happy,4,Phone,60
+2025-11-23,Neutral,3,SocialMedia,45
+2025-11-23,Sad,2,Gaming,30
+2025-11-23,Happy,6,Phone,70
+2025-11-23,Neutral,5,Phone,55
+2025-11-23,Sad,2,Game,40
