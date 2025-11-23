@@ -7,13 +7,13 @@ public class MoodEntry {
     private int hours;
     private String distraction;
     private LocalDate date;
-    private int score; // bro this is your productivity score
+    private int score; //  this is your productivity score
 
-    // simple constructor bro
+    // simple constructor 
     public MoodEntry(String mood, int hours, String distraction) {
         this.mood = mood;
         this.hours = hours;
-        this.distraction = distraction.replace(",", " "); // no commas, bro
+        this.distraction = distraction.replace(",", " "); // no commas
         this.date = LocalDate.now(); // today date auto
         this.score = 0; // will calculate later
     }

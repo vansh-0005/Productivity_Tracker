@@ -1,7 +1,7 @@
 package services;
 public class ProductivityCalculator {
 
-    // ok bro this calculates productivity score 0-100
+    // this calculates productivity score 0-100
     public int calculateScore(String mood, int hours, String distraction) {
         int score = 0;
 
